@@ -27,4 +27,4 @@ A Api tem três métodos básicos (cadastro, listar todos os usuários e listar 
 
 Você deverá ver uma tela como essa:
 
-<img src="Swagger Interface.png" alt="">
+<img src="Swagger-Interface.png" alt="">
